@@ -1,73 +1,127 @@
-# React + TypeScript + Vite
+# 🧠 Cognivex AI – Cognitive Sustainability Monitoring Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📌 Project Overview
+Cognivex AI is a web-based platform designed to monitor and analyze human cognitive performance in high-automation environments. The system evaluates how users interact with AI-driven tools and provides insights into decision-making quality, problem-solving efficiency, and automation dependency.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🎯 Objective
+The primary objective of this project is to analyze cognitive performance patterns and measure the balance between human thinking and AI assistance.
 
-## React Compiler
+This platform helps:
+- Monitor cognitive engagement
+- Identify decision fatigue
+- Analyze automation dependency
+- Improve human–AI collaboration
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🧩 Key Concept: Cognitive Sustainability Index (CSI)
+Cognivex AI introduces the **Cognitive Sustainability Index (CSI)** — a metric that measures how effectively a user maintains cognitive engagement while interacting with automated systems.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## ⚙️ Features
+- 📊 Interactive Analytics Dashboard  
+- 🧠 Cognitive Metrics Monitoring  
+- 🤖 Automation Dependency Tracking  
+- 📈 Performance Visualization (Charts)  
+- 🌐 Multi-page Navigation (Home, Dashboard, About)  
+- ✨ Smooth UI Animations  
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 📊 Cognitive Metrics
+The system evaluates:
+- Problem Solving Speed  
+- Decision Accuracy  
+- Error Recovery Time  
+- Memory Recall  
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## 🛠️ Technologies Used
+- React (Frontend Framework)
+- TypeScript / JavaScript
+- Chart.js (Data Visualization)
+- Framer Motion (Animations)
+- Node.js (Runtime Environment)
+- Git & GitHub (Version Control)
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
+
+## 🖥️ Project Structure
+
+cognivex-ai/
+│── src/
+│ ├── pages/
+│ │ ├── Home.tsx
+│ │ ├── Dashboard.tsx
+│ │ └── About.tsx
+│ ├── App.tsx
+│ └── main.tsx
+│── package.json
+│── README.md
+
+
+---
+
+## 🚀 How to Run the Project
+
+1. Clone the repository:
+
+git clone https://github.com/your-username/cognivex-ai.git
+
+
+2. Navigate to project folder:
+
+cd cognivex-ai
+
+
+3. Install dependencies:
+
+npm install
+
+
+4. Run the project:
+
+npm run dev
+
+
+5. Open in browser:
+
+http://localhost:5173
+
+
+---
+
+## 📌 Output
+- Fully functional React-based web application  
+- Interactive dashboard with charts  
+- Multi-page navigation system  
+- Responsive and modern UI  
+
+---
+
+## 💡 Key Insights
+- Automation influences human decision-making patterns  
+- Balanced human–AI interaction improves productivity  
+- Monitoring cognitive engagement prevents skill degradation  
+
+---
+
+## 🔮 Future Enhancements
+- Real-time data tracking  
+- AI-based cognitive prediction models  
+- Backend integration with databases  
+- Advanced analytics and reporting  
+
+---
+
+## 📚 Conclusion
+Cognivex AI demonstrates a conceptual framework for analyzing cognitive sustainability in AI-driven environments. The platform provides a structured approach to understanding and improving human–AI collaboration.
+
+---
+
+## 👨‍💻 Author
+Developed as part of Week-4 Internship Project.
